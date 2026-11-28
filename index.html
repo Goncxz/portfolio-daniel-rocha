@@ -36,16 +36,41 @@
 
   <main id="conteudo">
     <section class="section about-section" id="sobre" aria-labelledby="sobre-title">
-      <div class="container about-grid">
-        <div class="section-intro">
-          <p class="section-label"><span>01</span> / SOBRE MIM</p>
-          <h1 id="sobre-title">Daniel <em>Rocha</em></h1>
+      <div class="container">
+        <div class="about-grid">
+          <div class="section-intro">
+            <h1 id="sobre-title">Daniel <em>Rocha</em></h1>
+            <p class="about-role">Analista de Planejamento Pleno na CVC Corp</p>
+            <p class="about-summary">Desenvolvo dashboards, automações e soluções de IA para análise de dados comerciais.</p>
+            <div class="about-actions">
+              <a class="button button-primary" href="#projetos">Ver projetos</a>
+              <a class="inline-link" href="#experiencia">Ver experiência</a>
+            </div>
+          </div>
+
+          <figure class="about-project" aria-labelledby="about-project-title">
+            <figcaption class="about-project-header">
+              <h2 id="about-project-title">Pipeline de dados de turismo</h2>
+              <p>Da API do Banco Mundial ao PostgreSQL, com Python.</p>
+            </figcaption>
+            <div class="about-project-body">
+              <p class="about-project-total"><strong>62</strong> registros validados</p>
+              <ul class="about-project-chart" aria-label="Registros por país">
+                <li><span>Argentina</span><span class="about-project-track" aria-hidden="true"><span style="--bar-width:100%"></span></span><strong>25</strong></li>
+                <li><span>Brasil</span><span class="about-project-track" aria-hidden="true"><span style="--bar-width:100%"></span></span><strong>25</strong></li>
+                <li><span>Chile</span><span class="about-project-track" aria-hidden="true"><span style="--bar-width:48%"></span></span><strong>12</strong></li>
+              </ul>
+              <a class="inline-link" href="https://github.com/Goncxz/pipeline_turismo">Ver pipeline no GitHub</a>
+            </div>
+          </figure>
         </div>
-        <div class="about-content">
-          <p class="large-copy">Sou Analista de Planejamento Pleno na CVC Corp, com dois anos de experiência em análise de dados comerciais.</p>
-          <p>Desenvolvo dashboards em Power BI para acompanhar vendas, metas e resultados de campanhas por canal e unidade de negócio.</p>
-          <p>Uso SQL e Python no Databricks para preparar dados e desenvolvo automações de relatórios e soluções de IA que permitem a diretores e gerentes consultar indicadores em linguagem natural.</p>
-          <a class="inline-link" href="#competencias">Veja minhas competências <span aria-hidden="true">↗</span></a>
+
+        <div class="about-details">
+          <h2>O que faço</h2>
+          <div>
+            <p>Tenho dois anos de experiência em análise de dados comerciais. Desenvolvo dashboards em Power BI para acompanhar vendas, metas e resultados de campanhas por canal e unidade de negócio.</p>
+            <p>Uso SQL e Python no Databricks para preparar dados. Também desenvolvo automações de relatórios e soluções de IA que permitem a diretores e gerentes consultar indicadores em linguagem natural.</p>
+          </div>
         </div>
       </div>
     </section>
